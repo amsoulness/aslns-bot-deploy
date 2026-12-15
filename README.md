@@ -1,6 +1,6 @@
 # ASLNS bot deployment image
 
-[![Support / Tip](https://img.shields.io/badge/Support%20/%20Tip-Buy%20Me%20a%20Coffee-FFDD00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/amsoulness)
+[![Support / Tip](https://img.shields.io/badge/Support%20/%20Tip-Buy%20Me%20a%20Shake-FFDD00)](https://www.aslns.online/buymeashake)
 
 
 This repository packages [Amsoulness-MD](https://github.com/amsoulness/amsoulness-md) for deployment on Render. The framework repository owns the commands and configuration. This repository owns the [Dockerfile](Dockerfile).
@@ -28,4 +28,4 @@ For runtime configuration, consult the [framework configuration template](https:
 
 ## Support Development
 
-If you find this project useful, you can [support its development](https://buymeacoffee.com/amsoulness). Thanks for visiting!
+If you find this project useful, you can [support its development](https://www.aslns.online/buymeashake). Thanks for visiting!
